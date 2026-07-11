@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ttnn_runtime_artifacts/
+.tracy_artifacts/
+pipeline_artifacts/
+artifacts/
+*.pt
+*.pth
+*.tracy
+*.log
+dist/
+build/
+*.egg-info/
